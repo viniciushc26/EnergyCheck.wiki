@@ -43,7 +43,7 @@ Clique [aqui]() para acessar o cronograma.
 |  01  | ESP32 DEVKIT V1                       | peça      | R$ 80,00 | 1 | R$ 80,00  |
 |  01  | Cabo Jumper                           | conjunto  | R$ 15,00 | 1 | R$ 15,00  | 
 |  01  | Resistores e capacitores              | conjunto  | R$ 20,00 | 1 | R$ 20,00  |
-                                                           |        TOTAL:| R$ 205,00 |
+
 
 # Unidades curriculares envolvidas
 > liste as unidades curriculares envolvidas com o tema escolhido
