@@ -6,7 +6,7 @@ Aluno(s): Vinícius Hercilio Correa
 Orientador: Fernanda Isabel Marques Argoud da Silva
 
 # Objetivo geral
-> Desenvolver um medidor de energia residencial para cálculo de gastos com energia elétrica no estado de SC através de um aplicativo android
+* Desenvolver um medidor de energia residencial para cálculo de gastos com energia elétrica no estado de SC através de um aplicativo android
 
 
 # Objetivos específicos
@@ -21,9 +21,9 @@ Pesquisar e compreender o funcionamento do medidor de quilowatt-hora e os fatore
   testes.
 
 # Metodologia
-> O projeto proposto é um medidor de quilowatt-hora, onde se é possível avaliar o custo da fatura da conta de luz. O sistema aborda a medição não invasiva, e os dados são administrados através de um código carregado ao microcontrolador, após isso, será enviado via wifi para um banco de dados, após esta etapa, o aplicativo ficará responsável por ler este banco de dados e apresentar as informações úteis ao consumidor, o usuário poderá visualizar informações como: Preço da fatura atual, preço estimado da próxima fatura com base nos gastos atuais, potência total consumida, relatório de gasto energético tanto semanal quanto diário, e saberá qual bandeira tarifária esta vigente no momento.
+   O projeto proposto é um medidor de quilowatt-hora, onde se é possível avaliar o custo da fatura da conta de luz. O sistema aborda a medição não invasiva, e os dados são administrados através de um código carregado ao microcontrolador, após isso, será enviado via wifi para um banco de dados, após esta etapa, o aplicativo ficará responsável por ler este banco de dados e apresentar as informações úteis ao consumidor, o usuário poderá visualizar informações como: Preço da fatura atual, preço estimado da próxima fatura com base nos gastos atuais, potência total consumida, relatório de gasto energético tanto semanal quanto diário, e saberá qual bandeira tarifária esta vigente no momento.
 
-> Em suma, será um protótipo acoplado após ao o medidor de energia, que será capaz de analisar a corrente e a tensão através do cabo principal de fornecimento,  módulos de corrente e tensão serão encarregados das medições e estarão conectados ao ESP-32, o mesmo enviará os dados a um banco de dados para que seja possível que o usuário obtenha tais informações.
+   Em suma, será um protótipo acoplado após ao o medidor de energia, que será capaz de analisar a corrente e a tensão através do cabo principal de fornecimento,  módulos de corrente e tensão serão encarregados das medições e estarão conectados ao ESP-32, o mesmo enviará os dados a um banco de dados para que seja possível que o usuário obtenha tais informações.
 
 # Cronograma
 > crie um projeto no GitHub discriminando as ações e o período em que as mesmas serão realizadas
@@ -47,5 +47,7 @@ Clique [aqui]() para acessar o cronograma.
 
 # Unidades curriculares envolvidas
 > liste as unidades curriculares envolvidas com o tema escolhido
-- Instalações elétricas;
-- Microprocessadores.
+* Instalações elétricas;
+* Microprocessadores.
+* Programação 1
+* Programação 2
