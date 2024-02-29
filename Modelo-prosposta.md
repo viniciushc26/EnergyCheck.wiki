@@ -46,7 +46,6 @@ Clique [aqui]() para acessar o cronograma.
 
 
 # Unidades curriculares envolvidas
-> liste as unidades curriculares envolvidas com o tema escolhido
 * Instalações elétricas;
 * Microprocessadores.
 * Programação 1
