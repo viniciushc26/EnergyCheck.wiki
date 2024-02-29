@@ -32,9 +32,6 @@ Pesquisar e compreender o funcionamento do medidor de quilowatt-hora e os fatore
 Clique [aqui]() para acessar o cronograma.
 
 # Lista de materiais
-> crie uma lista dos materiais que serão necessários para a execução do projeto
-> 
-> utilize preço médio do mercado mesmo que não seja necessário comprar
 
 | Item | Descrição | Unidade | Valor Unitário | Quantidade | Total |
 | ---- | ------------- | --- | ------------- | ------------- | ------------- |
