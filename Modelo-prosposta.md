@@ -10,7 +10,7 @@ Orientador: Fernanda Isabel Marques Argoud da Silva
 
 
 # Objetivos específicos
-Pesquisar e compreender o funcionamento do medidor de quilowatt-hora e os fatores que afetam o consumo de energia elétrica em residências.
+
 * Desenvolver um circuito eletrônico para medir e registrar o consumo de energia elétrica em tempo real.
 * Programar o microcontrolador para processar os dados coletados pelo circuito e calcular o consumo de energia em quilowatt-hora.
 * Implementar um sistema de comunicação sem fio (Wi-Fi), para transferir os dados de consumo de energia para um dispositivo móvel.
