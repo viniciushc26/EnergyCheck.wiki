@@ -56,6 +56,11 @@ O projeto EnergyCheck consiste em um sistema de medição e monitoramento de ene
 Com essa metodologia, o projeto EnergyCheck oferece uma solução completa para o monitoramento e a gestão do consumo de energia elétrica em residências, combinando hardware e software para fornecer informações relevantes e empoderar o usuário a tomar decisões mais conscientes sobre o seu consumo.
 
 ## Resultados
+![Esquematico_TCC](https://github.com/user-attachments/assets/d0fcab7e-540e-4856-89ca-9c157639b0cc)
+
+
+
+
 
 [Incluir e comentar sobre: Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
 
