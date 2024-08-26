@@ -176,11 +176,14 @@ Considerando a divisão do trabalho em hardware e software, apresento abaixo alg
 
 ## Referências
 
-https://www.youtube.com/watch?v=mJ3bGvy0WAY
+DECUYPER, Xavier. DIY Home Energy Monitor: ESP32 + CT Sensors + Emonlib | Simply Explained. Simply Explained, [S. l.]. Disponível em: https://simplyexplained.com/blog/Home-Energy-Monitor-ESP32-CT-Sensor-Emonlib/. Acesso em: 17 de jul. 2024.
 
-https://www.youtube.com/watch?v=_ADdFH2K7SI&t=1295s
+Expo. Expo Docs. Expo, 2017. Disponível em: https://docs.expo.dev/. Acesso em: 30 jul. 2024.
 
-https://reactnative.dev/
+JavaScript Mastery. Build and Deploy a React Native App | 2023 React Native Course Tutorial for Beginners. YouTube, 2023. Disponível em: https://www.youtube.com/watch?v=mJ3bGvy0WAY. Acesso em: 12 jul. 2024.
 
-https://docs.expo.dev/
+maπeo. Como comunicar Esp32 com Firebase. YouTube, 18 de fev. de 2022. Disponível em: https://m.youtube.com/watch?v=W1FbFqtu8J4. Acesso em: 15 ago. 2024.
+
+Meta Platforms, Inc. React Native. React Native, 2015. Disponível em: https://reactnative.dev/. Acesso em: 12 ago. 2024.
+
 
