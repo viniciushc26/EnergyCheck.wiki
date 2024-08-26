@@ -114,21 +114,73 @@ Perfil: Exibe o nome e o e-mail do proprietário da conta, além de oferecer op�
 </table>
 
 
+#### 5. Testes iniciais
+
+Na fase inicial dos testes, foram realizadas observações e registros que fornecem informações relevantes sobre o projeto. Na primeira imagem, é possível visualizar a placa na qual o circuito está funcionando, já na segunda, como o protótipo está funcionando em minha residência. Durante um período de 24 horas, o projeto foi mantido em funcionamento para avaliação.
+
+A partir dos testes iniciais, três conclusões relevantes podem ser obtidas:
+1: A medição de kWh está funcionando corretamente aparentemente, haja visto que o medidor de energia e os valores de kWh apresentados é mínima.
+3: Existe uma desconexão do Wi-Fi com o ESP32 que ocorre em alguns momentos, prejudicando a medição.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/0e512bc7-4252-482a-b72c-0fdd23bbb517" alt="Placa de Circuito Impressa" width="900"></td>
+  <tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/73b602a1-661e-4f9d-bfc6-39473fee1486" alt="Projeto em teste" width="900"></td>
+  </tr>
+</table>
 
 
+#### 6. Testes Finais
 
-[Incluir e comentar sobre: Diagrama final do protótipo, descrição dos testes realizados, apresentação e análise dos resultados dos testes realizados, fotos, diagramas, tabelas comparativas.]
+Na etapa final dos testes, foram realizadas todas as avaliações necessárias para validar o projeto. Durante um período contínuo de 5 dias, o sistema permaneceu em funcionamento, fornecendo dados essenciais para a conclusão do projeto.
+
+Na primeira imagem, pode-se observar um consumo de 64 kWh ao longo de todo o processo. Com base nesses dados, é possível projetar um possível gasto de aproximadamente 198 reais até o final do mês, considerando os gastos acumulados até o momento.
+
+É importante ressaltar que os problemas identificados durante a fase inicial de testes foram devidamente solucionados. A desconexão com a rede Wi-Fi foi resolvido por meio da implementação de uma função no código do programa, essa função é ativadas automaticamente sempre que ocorre uma desconexão,  garantindo a estabilidade do sistema.
+
+Com base nos resultados dos testes finais, podemos concluir que o projeto atende aos parâmetros estabelecidos, demonstrando estabilidade e funcionalidade. As fases de teste foram concluídas com sucesso, validando o projeto como um todo.
+
+
 
 ## Conclusão
 
 ### Dificuldades encontradas
 
-[Apresente as dificuldades encontradas durante ao longo do desenvolvimento do seu trabalho.]
+O desenvolvimento do projeto EnergyCheck apresentou diversos desafios, principalmente devido à sua natureza multidisciplinar, que envolveu desde a programação de um microcontrolador até a criação de um aplicativo móvel e a utilização de um banco de dados em nuvem.
+
+O projeto demandou grande esforço individual para superar a curva de aprendizado na programação em linguagem C para o microcontrolador, bem como no desenvolvimento do aplicativo em React Native e na utilização do Firebase como banco de dados. A falta de experiência prévia com essas tecnologias exigiu dedicação e tempo para a aquisição de novos conhecimentos e habilidades.
+
+Outro desafio significativo foi a transição do circuito eletrônico da protoboard para uma placa de circuito impresso (PCB). Essa etapa exigiu atenção aos detalhes do layout, à seleção de componentes adequados e à realização de testes para garantir o funcionamento correto do sistema.
 
 ### Sugestões para trabalhos futuros
 
-[Apresente suas sugestões de trabalhos futuros.]
+Considerando a divisão do trabalho em hardware e software, apresento abaixo algumas sugestões para possíveis melhorias e expansões do projeto:
+
+#### Parte de Hardware:
+
+* __Criação de uma caixa impressa por uma impressora 3D:__ Uma caixa personalizada, produzida por meio de impressão 3D, pode ser projetada para abrigar o sistema. Essa caixa poderia incluir espaço para um display LCD, facilitando a visualização dos gastos com energia elétrica de forma mais conveniente.
+
+* __Aquisição de mais sensores de corrente para a leitura de gastos por disjuntor:__ Caso haja interesse em monitorar o consumo de energia de diferentes circuitos individuais, a aquisição de sensores de corrente adicionais pode ser considerada. Dessa forma, será possível obter dados mais detalhados sobre o consumo em cada disjuntor.
+
+
+
+#### Parte de Software:
+
+* __Inclusão de dicas no aplicativo em como reduzir as tarifas de energia elétrica:__ O aplicativo poderia oferecer dicas práticas e personalizadas para ajudar o usuário a reduzir o consumo de energia e, consequentemente, o valor da fatura.
+
+* __Integração com dispositivos inteligentes:__ Permitir a integração do EnergyCheck com outros dispositivos inteligentes da casa, como lâmpadas, termostatos e eletrodomésticos, para um controle mais amplo e automatizado do consumo de energia.
+
+
 
 ## Referências
 
-[Inserir todas as referências utilizadas. Sugere-se o uso do site referenciabibliografica.net para a geração das referências. Veja o exemplo abaixo.]
+https://www.youtube.com/watch?v=mJ3bGvy0WAY
+
+https://www.youtube.com/watch?v=_ADdFH2K7SI&t=1295s
+
+https://reactnative.dev/
+
+https://docs.expo.dev/
+
