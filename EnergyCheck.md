@@ -134,17 +134,28 @@ A partir dos testes iniciais, três conclusões relevantes podem ser obtidas:
 
 #### 6. Testes Finais
 
-Na etapa final dos testes, foram realizadas todas as avaliações necessárias para validar o projeto. Durante um período contínuo de 5 dias, o sistema permaneceu em funcionamento, fornecendo dados essenciais para a conclusão do projeto.
+Na etapa final de validação do projeto, o sistema EnergyCheck foi submetido a um período de testes contínuos de 5 dias, com o objetivo de avaliar sua estabilidade, funcionalidade e precisão na coleta e apresentação de dados.
 
-Na primeira imagem, pode-se observar um consumo de 64 kWh ao longo de todo o processo. Com base nesses dados, é possível projetar um possível gasto de aproximadamente 198 reais até o final do mês, considerando os gastos acumulados até o momento.
+Resultados dos Testes
 
-É importante ressaltar que os problemas identificados durante a fase inicial de testes foram devidamente solucionados. A desconexão com a rede Wi-Fi foi resolvido por meio da implementação de uma função no código do programa, essa função é ativadas automaticamente sempre que ocorre uma desconexão,  garantindo a estabilidade do sistema.
+__Consumo de Energia:__ Durante o período de testes, o sistema registrou um consumo total de 57 kWh, o que permitiu projetar um possível gasto de aproximadamente R$ 47,00 até o final do mês, considerando a proximidade do término do período de cobrança.
+
+__Consumo Diário:__ A análise dos dados coletados entre o final da quinta-feira e a quarta-feira seguinte possibilitou a visualização do consumo de energia em cada dia, demonstrando a efetividade da funcionalidade de registro diário implementada no sistema.
+
+__Estabilidade da Conexão:__ Problemas de desconexão com a rede Wi-Fi, identificados em fases anteriores de testes, foram solucionados com a implementação de uma função de reconexão automática no código do microcontrolador, garantindo a continuidade da coleta e do envio de dados.
 
 Com base nos resultados dos testes finais, podemos concluir que o projeto atende aos parâmetros estabelecidos, demonstrando estabilidade e funcionalidade. As fases de teste foram concluídas com sucesso, validando o projeto como um todo.
 
+<table>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/75243b1e-a939-49e5-9a9c-0e5d17a8d9c1" alt="Tela 1 - Após testes" width="300"></td>
+    <td><img src="https://github.com/user-attachments/assets/b4b37a95-8684-4c66-8cc8-f806995d259f" alt="Tela 2 - Após testes" width="300"></td>
+  </tr>
+</table>
 
 
 ## Conclusão
+
 
 ### Dificuldades encontradas
 
