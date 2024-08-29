@@ -33,7 +33,7 @@ O projeto EnergyCheck consiste em um sistema de medição e monitoramento de ene
 
 #### 1. Medição de Energia
 
-* Sensores: Sensores de corrente e tensão são acoplados ao cabo principal de fornecimento de energia da residência, permitindo a medição não invasiva dos parâmetros elétricos.
+* Sensores: O Sensor de corrente é acoplados ao cabo principal de fornecimento de energia da residência, já o sensor de tensão é conectado a uma tomada, permitindo a medição não invasiva dos parâmetros elétricos.
 * Microcontrolador: Um microcontrolador ESP32 é responsável por receber os sinais dos sensores, processá-los e calcular o consumo de energia em quilowatt-hora (kWh).
 * Comunicação: O ESP32 utiliza um módulo Wi-Fi para enviar os dados de consumo coletados para um banco de dados em nuvem (Firebase).
 
@@ -41,7 +41,7 @@ O projeto EnergyCheck consiste em um sistema de medição e monitoramento de ene
 
 * Banco de Dados: O Firebase armazena os dados de consumo enviados pelo ESP32, garantindo sua persistência e acessibilidade.
 * Cálculos e Estimativas: O sistema realiza cálculos para estimar o valor da fatura de energia com base no consumo e nas tarifas da região de Santa Catarina. Além disso, projeta o gasto total de energia ao final do mês, considerando o padrão de consumo atual.
-* Geração de Relatórios: O sistema gera relatórios detalhados sobre o consumo de energia, incluindo gráficos diários e semanais, para auxiliar o usuário na identificação de padrões de uso e na tomada de decisões para otimizar o consumo.
+* Geração de Relatórios: O sistema gera gráficos diários e semanais, para auxiliar o usuário na identificação de padrões de uso e na tomada de decisões para otimizar o consumo.
 
 #### 3. Apresentação de Informações
 
@@ -51,7 +51,7 @@ O projeto EnergyCheck consiste em um sistema de medição e monitoramento de ene
 * Histórico de Faturas: O usuário pode consultar o histórico de suas últimas faturas, comparando o consumo ao longo do tempo e avaliando a efetividade de suas ações para economizar energia.
 * Notificações: O aplicativo permite ao usuário definir um valor máximo desejado para a fatura e envia notificações quando o consumo se aproxima desse limite (90%), incentivando o uso consciente da energia.
 *  Bandeira Tarifária: O aplicativo informa a bandeira tarifária vigente, permitindo ao usuário compreender o impacto da tarifa na sua conta de luz.
-Com essa metodologia, o projeto EnergyCheck oferece uma solução completa para o monitoramento e a gestão do consumo de energia elétrica em residências, combinando hardware e software para fornecer informações relevantes e empoderar o usuário a tomar decisões mais conscientes sobre o seu consumo.
+
 
 ## Resultados
 
@@ -59,7 +59,7 @@ Com essa metodologia, o projeto EnergyCheck oferece uma solução completa para 
 
 A montagem do circuito envolve a configuração do sensor de corrente e do circuito de tensão.
 
-Para o sensor de corrente, é utilizado um divisor de tensão composto por dois resistores de 10k Ω ligados em serie. Essa configuração permite que o ESP32 leia as variações de tensão de forma adequada, transformando-as de negativas para positivas. Além disso, é adicionado um capacitor de 10uF para filtrar o sinal recebido e reduzir interferências. O sensor de corrente é conectado a uma resistência de 47 Ω, isso porque o sensor de corrente transforma uma corrente de até 100 A em 50 mA, com isso, essa corrente ao percorrer a resistência de 47 Ω, gera uma tensão na qual o ESP32 é capaz de ler. É importante ressaltar que o sensor é posicionado em apenas uma fase do cabo, permitindo a leitura do campo magnético ao redor do cabo por meio do efeito Hall.
+Para o sensor de corrente, é utilizado um divisor de tensão composto por dois resistores de 10 kΩ ligados em serie. Essa configuração permite que o ESP32 leia as variações de tensão de forma adequada, transformando-as de negativas para positivas. Além disso, é adicionado um capacitor de 10 uF para filtrar o sinal recebido e reduzir interferências. O sensor de corrente é conectado a uma resistência de 47 Ω, isso porque o sensor de corrente transforma uma corrente de até 100 A em 50 mA, com isso, essa corrente ao percorrer a resistência de 47 Ω, gera uma tensão na qual o ESP32 é capaz de ler. É importante ressaltar que o sensor é posicionado em apenas uma fase do cabo, permitindo a leitura do campo magnético ao redor do cabo por meio do efeito Hall.
 
 No circuito de tensão, são necessárias três conexões: VCC, OUT e GND. O pino VCC é conectado à alimentação de 5V do ESP32, o pino OUT é conectado ao pino 32 do ESP32, e o pino GND é ligado ao terra do microcontrolador. Para a leitura da tensão, são conectados dois cabos à rede elétrica, um na fase e outro no neutro. Essa configuração permite que o sensor realize a medição da tensão.
 ![Esquematico_TCC](https://github.com/user-attachments/assets/d0fcab7e-540e-4856-89ca-9c157639b0cc)
