@@ -29,7 +29,7 @@ Diante desse cenário, o projeto EnergyCheck propõe uma solução inovadora e a
 
 ### Métodos
 
-O projeto EnergyCheck consiste em um sistema de medição e monitoramento de energia elétrica residencial, composto por um dispositivo de hardware e um aplicativo móvel. A seguir, descrevemos o funcionamento do sistema, desde a coleta de dados até a apresentação das informações ao usuário.
+O projeto EnergyCheck consiste em um sistema de medição e monitoramento de energia elétrica residencial, composto por um dispositivo de hardware e um aplicativo móvel. A seguir, descreve-se o funcionamento do sistema, desde a coleta de dados até a apresentação das informações ao usuário.
 
 #### 1. Medição de Energia
 
