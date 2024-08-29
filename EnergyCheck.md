@@ -116,8 +116,10 @@ Perfil: Exibe o nome e o e-mail do proprietário da conta, além de oferecer op�
 
 Na fase inicial dos testes, foram realizadas observações e registros que fornecem informações relevantes sobre o projeto. Na primeira imagem, é possível visualizar a placa na qual o circuito está funcionando, já na segunda, como o protótipo está funcionando em minha residência. Durante um período de 24 horas, o projeto foi mantido em funcionamento para avaliação.
 
-A partir dos testes iniciais, três conclusões relevantes podem ser obtidas:
-1: A medição de kWh está funcionando corretamente aparentemente, haja visto que o medidor de energia e os valores de kWh apresentados é mínima.
+A partir dos testes iniciais, duas conclusões relevantes podem ser obtidas:
+
+1: A medição de kWh está funcionando corretamente, haja visto que o medidor de energia e os valores de kWh apresentados é mínima.
+
 3: Existe uma desconexão do Wi-Fi com o ESP32 que ocorre em alguns momentos, prejudicando a medição.
 
 <table>
